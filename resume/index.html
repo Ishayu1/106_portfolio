@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Resume — Ishayu Ghosh</title>
-  <link rel="stylesheet" href="../images/style.css">
+  <link rel="stylesheet" href="../style.css">
 </head>
 <body>
   <nav>
@@ -16,22 +16,18 @@
       <li><a href="https://www.github.com/Ishayu1" target="_blank" rel="noopener noreferrer">GitHub</a></li>
     </ul>
   </nav>
-
   <header>
     <h1>Ishayu Ghosh</h1>
     <p>Resume / CV</p>
-    <p>
-      Also available as a PDF:
-      <a href="Ishayu_Ghosh_Resume.pdf" download>Ishayu_Ghosh_Resume.pdf</a>
-    </p>
   </header>
 
   <main>
     <section id="contact" aria-labelledby="contact-heading">
       <h2 id="contact-heading">Contact</h2>
       <ul>
-        <li>Email: <a href="mailto:ishayu.ghosh@gmail.com">ishayu.ghosh@gmail.com</a></li>
-        <li><a href="https://www.github.com/Ishayu1" target="_blank" rel="noopener noreferrer">GitHub (Ishayu1)</a></li>
+        <li>Email: <a href="mailto:ighosh@ucsd.edu">ighosh@ucsd.edu</a></li>
+        <li><a href="https://linkedin.com/in/ishayughosh" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/Ishayu1" target="_blank" rel="noopener noreferrer">GitHub</a></li>
       </ul>
     </section>
 
@@ -49,33 +45,98 @@
       <article aria-labelledby="edu-ucsd-title">
         <header>
           <h3 id="edu-ucsd-title">University of California, San Diego</h3>
-          <p>Bachelor of Science, Data Science <span aria-hidden="true">·</span> <time datetime="2023-09">September 2023</time> – present</p>
+          <p>La Jolla, CA</p>
+          <p>B.S. in Data Science, Minor in Mathematics; GPA: 3.93 — Provost’s Honors</p>
+          <p><time datetime="2024-09">September 2024</time> – <time datetime="2027-06">June 2027</time> (expected)</p>
         </header>
-        <p>Coursework and projects emphasize statistical modeling, computing, and interdisciplinary applications of data science.</p>
       </article>
     </section>
 
     <section id="skills" aria-labelledby="skills-heading">
       <h2 id="skills-heading">Technical skills</h2>
       <ul>
-        <li>Languages: Python, JavaScript, SQL</li>
-        <li>Web: HTML, CSS, REST-style APIs</li>
-        <li>Tools: Git, Unix-style command line, data analysis workflows</li>
-        <li>Interests: machine learning, software architecture, analytics</li>
+        <li><strong>Languages:</strong> Python, Java, HTML, CSS, JavaScript, TypeScript, SQL, MATLAB</li>
+        <li><strong>Libraries / frameworks:</strong> Scikit-Learn, Express.js, React, Node.js, Tailwind, PyTorch, MNE, SciPy, Ollama</li>
+        <li><strong>Tools:</strong> AWS, Dataiku, Git</li>
       </ul>
     </section>
 
     <section id="experience" aria-labelledby="experience-heading">
       <h2 id="experience-heading">Experience</h2>
 
-      <article aria-labelledby="exp-project-lead-title">
+      <article aria-labelledby="exp-sdsc-title">
         <header>
-          <h3 id="exp-project-lead-title">Independent &amp; course projects</h3>
-          <p><time datetime="2024-01">2024</time> – present</p>
+          <h3 id="exp-sdsc-title">AI engineering intern — San Diego Supercomputer Center</h3>
+          <p>La Jolla, CA <span aria-hidden="true">·</span> <time datetime="2025-11">November 2025</time> – present</p>
         </header>
         <ul>
-          <li>Built portfolio and project demos with an emphasis on clear structure and accessibility.</li>
-          <li>Practiced end-to-end development: design, implementation, testing, and deployment concepts.</li>
+          <li>Built an agentic ML recommendation system that uses LLM reasoning and executable tools to make structured model-selection decisions across tabular, NLP, and vision tasks.</li>
+          <li>Designed a schema-based tool-calling system that validates LLM outputs and recovers from errors (e.g., malformed responses, invalid tool invocations).</li>
+          <li>Fine-tuned recommended Hugging Face models for over 90% accuracy on image classification datasets.</li>
+        </ul>
+      </article>
+
+      <article aria-labelledby="exp-desalab-title">
+        <header>
+          <h3 id="exp-desalab-title">ML engineering intern — de Sa Lab, UCSD</h3>
+          <p>La Jolla, CA <span aria-hidden="true">·</span> <time datetime="2025-04">April 2025</time> – present</p>
+        </header>
+        <ul>
+          <li>Preprocessed raw EEG data across 60 channels using EEGLab: filtering, artifact removal using ICA, epoching around trials, synchronizing with hand motion data.</li>
+          <li>Designed a two-step classification pipeline: EEGNet (CNN for EEG) to decode kinematic features from EEG signals, followed by SVM to classify handwritten letters from the decoded kinematics.</li>
+          <li>Validated with stratified 5-fold cross-validation, replicating published benchmark results within 1% on a 5-letter subset.</li>
+        </ul>
+      </article>
+
+      <article aria-labelledby="exp-dsss-title">
+        <header>
+          <h3 id="exp-dsss-title">Software developer — UCSD Data Science Student Society</h3>
+          <p>La Jolla, CA <span aria-hidden="true">·</span> <time datetime="2024-10">October 2024</time> – present</p>
+        </header>
+        <ul>
+          <li>Created responsive design using HTML and Tailwind CSS, implementing animations, which increased society website traffic by 75%.</li>
+          <li>Optimized rendering and implemented lazy-loading in React and TypeScript to improve performance, reducing latency by 30%.</li>
+          <li>Developing backend for the society website using Supabase, Node.js, and Express.js, creating a points system to improve engagement for 500+ members and event participants.</li>
+        </ul>
+      </article>
+
+      <article aria-labelledby="exp-infinite-title">
+        <header>
+          <h3 id="exp-infinite-title">Data analyst intern — Infinite Uptime</h3>
+          <p>Remote <span aria-hidden="true">·</span> <time datetime="2023-01">January 2023</time> – <time datetime="2023-04">April 2023</time></p>
+        </header>
+        <ul>
+          <li>Processed large-scale industrial data (10,000×400+ records per file) from factory machine monitors using Python (Pandas, NumPy, OS).</li>
+          <li>Engineered a pipeline to detect and flag missing velocity features for each monitor, automatically recording missing columns in structured outputs.</li>
+          <li>Generalized code into reusable functions across 30+ daily files, reducing manual effort by 80%.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+
+      <article aria-labelledby="proj-tritonball-title">
+        <header>
+          <h3 id="proj-tritonball-title">TritonBall website</h3>
+          <p>React, TypeScript, CSS <span aria-hidden="true">·</span> <time datetime="2025-04">April 2025</time> – <time datetime="2025-06">June 2025</time></p>
+        </header>
+        <ul>
+          <li>Led end-to-end development of TritonBall’s website, creating an interactive platform for UCSD’s sports analytics community to access resources, research, and project opportunities.</li>
+          <li>Built a responsive, component-based frontend with React and CSS animations and APIs for calendar integration.</li>
+          <li>Worked closely with stakeholders through iterative feedback cycles so requirements were met, resulting in a 50% increase in membership.</li>
+        </ul>
+      </article>
+
+      <article aria-labelledby="proj-cricket-title">
+        <header>
+          <h3 id="proj-cricket-title">Dubai College cricket scoring web app</h3>
+          <p>Flask, Pandas, NumPy, Matplotlib, SQL <span aria-hidden="true">·</span> <time datetime="2023-01">January 2023</time> – <time datetime="2023-09">September 2023</time></p>
+        </header>
+        <ul>
+          <li>Built a scoring and analytics website for a school cricket team.</li>
+          <li>Used full-stack development for live scoring, storing match data, and visual analytics.</li>
+          <li>Used APIs to fetch and store recent world match data and display a scoreboard.</li>
         </ul>
       </article>
     </section>
